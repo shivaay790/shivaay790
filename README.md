@@ -48,6 +48,8 @@ Accepted at the **ICML 2026 CompLearn Workshop**.
 
 ### Selected engineering
 
+- **[longform-drift-eval](https://github.com/shivaay790/longform-drift-eval)** — does a long call decode as well as a short one? Built expecting drift, found none on clean audio, which changes where you look. Includes the control arm most long-form evals omit.
+- **[tts-channel-eval](https://github.com/shivaay790/tts-channel-eval)** — two of sixteen confirmation codes came back wrong at studio quality, before a phone line was involved. The channel is not the problem, the content is.
 - **[far-field-asr-eval](https://github.com/shivaay790/far-field-asr-eval)** — a service van and a warehouse with the same direct-to-reverberant ratio gave 5% and 81% word error rate. Reverberation time, not the ratio, is what predicts it. Image-source room simulation with fractional-delay interpolation.
 - **[endpointing-eval](https://github.com/shivaay790/endpointing-eval)** — most of a voice agent's felt latency is the endpointer, not the model. Latency tracks the silence threshold one for one, and the fast settings misread 100% of mid-turn pauses as the end of the turn.
 - **[clinical-entity-asr-eval](https://github.com/shivaay790/clinical-entity-asr-eval)** — a healthcare voice agent does not fail because word error rate went up; it fails because it got the drug name wrong. Scores the spans that decide a call. First run: 12.3% WER against 87.5% call success, with drug names the worst field at 75%.
