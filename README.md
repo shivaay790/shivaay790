@@ -48,6 +48,7 @@ Accepted at the **ICML 2026 CompLearn Workshop**.
 
 ### Selected engineering
 
+- **[voice-agent-preflight](https://github.com/shivaay790/voice-agent-preflight)** — describe a client deployment in five minutes, get a go or no go with the specific risks and an action for each. Every threshold traces to one of the benchmarks below rather than to a vendor claim. No dependencies.
 - **[longform-drift-eval](https://github.com/shivaay790/longform-drift-eval)** — does a long call decode as well as a short one? Built expecting drift, found none on clean audio, which changes where you look. Includes the control arm most long-form evals omit.
 - **[tts-channel-eval](https://github.com/shivaay790/tts-channel-eval)** — two of sixteen confirmation codes came back wrong at studio quality, before a phone line was involved. The channel is not the problem, the content is.
 - **[far-field-asr-eval](https://github.com/shivaay790/far-field-asr-eval)** — a service van and a warehouse with the same direct-to-reverberant ratio gave 5% and 81% word error rate. Reverberation time, not the ratio, is what predicts it. Image-source room simulation with fractional-delay interpolation.
