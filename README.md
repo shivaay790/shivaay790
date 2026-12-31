@@ -41,7 +41,7 @@ Accepted at the **ICML 2026 CompLearn Workshop**.
 - Voice-agent workflows on STT/TTS stacks for Fortune-30 hospital deployments. Automation ~35% → 60%+; backend integration errors down 40%.
 - Automated analytics across **1M+ healthcare calls/month** with Metabase dashboards. Escalations reduced to 28%.
 
-**AI Research Intern — Delhi Technological University**, Jun–Jul 2025
+**AI Research Intern**, Jun–Jul 2025
 - Liquid Neural Network architecture for audio deepfake detection, with cross-dataset generalization beyond Wav2Vec2.0 and Whisper-DF. This became FlowFake.
 
 ---
@@ -82,4 +82,4 @@ Every engagement ships a repo, a before/after benchmark you can re-run without m
 
 ---
 
-<sub>B.Tech CSE, Delhi Technological University · 1st ZervAI'25 (IIT Bombay) · 1st APOGEE'25 CTF (BITS Pilani) · Smart India Hackathon Grand Finalist · Co-Head, AIMS DTU</sub>
+<sub>1st ZervAI'25 (IIT Bombay) · 1st APOGEE'25 CTF (BITS Pilani) · Smart India Hackathon Grand Finalist</sub>
